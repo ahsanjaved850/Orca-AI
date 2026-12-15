@@ -79,8 +79,3 @@ All health calculations in Orca are based on established scientific guidelines:
 
 > **Disclaimer:** Information provided by Orca is for general wellness purposes only and does not constitute medical advice. Consult a healthcare professional before making significant changes to your diet or exercise routine.
 
----
-
-## License
-
-This project is private and proprietary. All rights reserved.
